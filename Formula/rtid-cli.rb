@@ -6,8 +6,8 @@ class RtidCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.0/rtid_v0.2.0_aarch64-apple-darwin.zip"
-      sha256 "387649b6b05200dc391c5a76bd32ca4f45143786559fb3e6b166b0d7855bbc77"
+      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.1/rtid_v0.2.1_aarch64-apple-darwin.zip"
+      sha256 "d5ee2e302fa3cc692d780694ae8ebcbda886afa2a87dd9d62cfbae312c79778a"
     end
     on_intel do
       disable! date: "2026-05-15", because: "no x86_64 macOS binary is provided"
@@ -16,12 +16,12 @@ class RtidCli < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.0/rtid_v0.2.0_aarch64-unknown-linux-musl.zip"
-      sha256 "4137bb1ae3077a3f5384855ee3e947fbeac85f58fff5245df6013eb87e93c533"
+      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.1/rtid_v0.2.1_aarch64-unknown-linux-musl.zip"
+      sha256 "0fd54a0dfbf32950fbd57667ba8da9fd0ee4ea5014cd8ed6688f2aa722bfeed2"
     end
     on_intel do
-      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.0/rtid_v0.2.0_x86_64-unknown-linux-musl.zip"
-      sha256 "80b7853c5528a9d54bb478d40603a025471a9c02ecfe8df6fe05ee0b1b4eb081"
+      url "https://github.com/sinofseven/rtid-cli/releases/download/v0.2.1/rtid_v0.2.1_x86_64-unknown-linux-musl.zip"
+      sha256 "b5fd0035b6bae0ce8eaa7930b83078f5838a66d130817d755a7588186c51c21d"
     end
   end
 
