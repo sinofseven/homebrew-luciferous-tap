@@ -16,7 +16,7 @@
     "aws-credential-process-provider-from-dotenv": {
       "name": "aws-credential-process-provider-from-dotenv",
       "description": "AWS credential provider from .env files for AWS CLI credential_process",
-      "display_name": null,
+      "display_name": "aws-credential-process-provider-from-dotenv",
       "url": "https://github.com/sinofseven/aws-credential-process-provider-from-dotenv"
     },
     "rtid-cli": {
