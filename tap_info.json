@@ -24,6 +24,12 @@
       "description": "This is CLI Tool for generating Reversed Timestamp ID.",
       "display_name": "rtid-cli",
       "url": "https://github.com/sinofseven/rtid-cli"
+    },
+    "aws-credential-provider-with-onepassword": {
+      "name": "aws-credential-provider-with-onepassword",
+      "description": "Provides AWS credentials stored in 1Password via credential_process",
+      "display_name": "aws-credential-provider-with-onepassword",
+      "url": "https://github.com/sinofseven/aws-credential-provider-with-onepassword"
     }
   }
 }

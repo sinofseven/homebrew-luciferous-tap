@@ -58,6 +58,18 @@ brew install rtid-cli
 brew install sinofseven/luciferous-tap/rtid-cli
 ```
 
+### [aws-credential-provider-with-onepassword](https://github.com/sinofseven/aws-credential-provider-with-onepassword)
+
+Provides AWS credentials stored in 1Password via credential_process
+
+```bash
+brew install aws-credential-provider-with-onepassword
+```
+
+```bash
+brew install sinofseven/luciferous-tap/aws-credential-provider-with-onepassword
+```
+
 ## Updating
 
 ```bash
