@@ -24,10 +24,12 @@ class TestRenderReadme:
                             "tool-a": TapPackage(
                                 name="tool-a",
                                 description="Tool A description",
+                                url="url:tool-a",
                             ),
                             "tool-b": TapPackage(
                                 name="tool-b",
                                 description="Tool B description",
+                                url="url:tool-b",
                             ),
                         },
                         mapping_formulas={},
@@ -45,10 +47,12 @@ class TestRenderReadme:
                             "linter": TapPackage(
                                 name="linter",
                                 description="Code linter tool",
+                                url="url:linter",
                             ),
                             "formatter": TapPackage(
                                 name="formatter",
                                 description="Code formatter tool",
+                                url="url:formatter",
                             ),
                         },
                     ),
@@ -64,12 +68,14 @@ class TestRenderReadme:
                             "gui-app": TapPackage(
                                 name="gui-app",
                                 description="GUI application",
+                                url="url:gui-app",
                             ),
                         },
                         mapping_formulas={
                             "cli-tool": TapPackage(
                                 name="cli-tool",
                                 description="CLI tool",
+                                url="url:cli-tool",
                             ),
                         },
                     ),
@@ -86,6 +92,7 @@ class TestRenderReadme:
                                 name="my-cask",
                                 description="My branded cask",
                                 display_name="My Branded Cask",
+                                url="url:my-cask",
                             ),
                         },
                         mapping_formulas={
@@ -93,6 +100,7 @@ class TestRenderReadme:
                                 name="my-formula",
                                 description="My formula",
                                 display_name="My CLI Tool",
+                                url="url:my-formula",
                             ),
                         },
                     ),
@@ -109,6 +117,7 @@ class TestRenderReadme:
                                 name="complex-app",
                                 description="This is a comprehensive application that provides many features including documentation generation, code analysis, and automated testing with support for multiple programming languages.",
                                 display_name="Complex Application",
+                                url="url:complex-app",
                             ),
                         },
                         mapping_formulas={},
@@ -125,6 +134,7 @@ class TestRenderReadme:
                             "my-special-tool": TapPackage(
                                 name="my-special-tool",
                                 description="A special tool",
+                                url="url:my-special-tool",
                             ),
                         },
                         mapping_formulas={},

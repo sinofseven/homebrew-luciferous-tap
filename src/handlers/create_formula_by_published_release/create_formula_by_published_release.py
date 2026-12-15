@@ -48,6 +48,7 @@ def main() -> None:
         name=formula.name,
         description=formula.description,
         display_name=env.display_name,
+        url=formula.homepage,
     )
     formula_text = render_formula(formula_info=formula)
     readme_text = render_readme(

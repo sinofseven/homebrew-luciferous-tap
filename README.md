@@ -10,7 +10,7 @@ brew tap sinofseven/luciferous-tap
 
 ## Available Formulas
 
-### oidc-jwks-converter
+### [oidc-jwks-converter](https://github.com/sinofseven/oidc-jwks-converter)
 
 CLI tool to extract and convert OIDC public keys to PEM certificate format
 
@@ -18,7 +18,11 @@ CLI tool to extract and convert OIDC public keys to PEM certificate format
 brew install oidc-jwks-converter
 ```
 
-### case-converter
+```bash
+brew install sinofseven/luciferous-tap/oidc-jwks-converter
+```
+
+### [case-converter](https://github.com/sinofseven/case-converter)
 
 Convert text between case styles: snake_case, camelCase, PascalCase, kebab-case and more.
 
@@ -26,7 +30,11 @@ Convert text between case styles: snake_case, camelCase, PascalCase, kebab-case 
 brew install case-converter
 ```
 
-### aws-credential-process-provider-from-dotenv
+```bash
+brew install sinofseven/luciferous-tap/case-converter
+```
+
+### [aws-credential-process-provider-from-dotenv](https://github.com/sinofseven/aws-credential-process-provider-from-dotenv)
 
 AWS credential provider from .env files for AWS CLI credential_process
 
@@ -34,12 +42,20 @@ AWS credential provider from .env files for AWS CLI credential_process
 brew install aws-credential-process-provider-from-dotenv
 ```
 
-### rtid-cli
+```bash
+brew install sinofseven/luciferous-tap/aws-credential-process-provider-from-dotenv
+```
+
+### [rtid-cli](https://github.com/sinofseven/rtid-cli)
 
 This is CLI Tool for generating Reversed Timestamp ID.
 
 ```bash
 brew install rtid-cli
+```
+
+```bash
+brew install sinofseven/luciferous-tap/rtid-cli
 ```
 
 ## Updating

@@ -10,7 +10,7 @@ brew tap dave/branded-tools
 
 ## Available Casks
 
-### My Branded Cask
+### [My Branded Cask](url:my-cask)
 
 My branded cask
 
@@ -18,14 +18,22 @@ My branded cask
 brew install --cask my-cask
 ```
 
+```bash
+brew install --cask dave/branded-tools/my-cask
+```
+
 ## Available Formulas
 
-### My CLI Tool
+### [My CLI Tool](url:my-formula)
 
 My formula
 
 ```bash
 brew install my-formula
+```
+
+```bash
+brew install dave/branded-tools/my-formula
 ```
 
 ## Updating

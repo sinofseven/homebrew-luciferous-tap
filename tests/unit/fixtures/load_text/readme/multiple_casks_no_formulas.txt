@@ -10,7 +10,7 @@ brew tap alice/utilities
 
 ## Available Casks
 
-### tool-a
+### [tool-a](url:tool-a)
 
 Tool A description
 
@@ -18,12 +18,20 @@ Tool A description
 brew install --cask tool-a
 ```
 
-### tool-b
+```bash
+brew install --cask alice/utilities/tool-a
+```
+
+### [tool-b](url:tool-b)
 
 Tool B description
 
 ```bash
 brew install --cask tool-b
+```
+
+```bash
+brew install --cask alice/utilities/tool-b
 ```
 
 ## Updating

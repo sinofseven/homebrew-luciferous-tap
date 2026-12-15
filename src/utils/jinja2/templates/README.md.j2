@@ -13,12 +13,16 @@ brew tap {{ tap_name }}
 {% endif %}
 {% for cask in all_casks %}
 
-### {{ cask.display_name if cask.display_name else cask.name }}
+### [{{ cask.display_name if cask.display_name else cask.name }}]({{ cask.url }})
 
 {{ cask.description }}
 
 ```bash
 brew install --cask {{ cask.name }}
+```
+
+```bash
+brew install --cask {{ tap_name }}/{{ cask.name }}
 ```
 {% endfor %}
 {% if all_formulas|length > 0 %}
@@ -27,12 +31,16 @@ brew install --cask {{ cask.name }}
 {% endif %}
 {% for formula in all_formulas %}
 
-### {{ formula.display_name if formula.display_name else formula.name }}
+### [{{ formula.display_name if formula.display_name else formula.name }}]({{ formula.url }})
 
 {{ formula.description }}
 
 ```bash
 brew install {{ formula.name }}
+```
+
+```bash
+brew install {{ tap_name }}/{{ formula.name }}
 ```
 {% endfor %}
 

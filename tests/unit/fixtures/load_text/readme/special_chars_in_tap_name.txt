@@ -10,12 +10,16 @@ brew tap user-name/homebrew-special-tap-name
 
 ## Available Casks
 
-### my-special-tool
+### [my-special-tool](url:my-special-tool)
 
 A special tool
 
 ```bash
 brew install --cask my-special-tool
+```
+
+```bash
+brew install --cask user-name/homebrew-special-tap-name/my-special-tool
 ```
 
 ## Updating

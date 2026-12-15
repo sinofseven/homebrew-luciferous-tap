@@ -3,6 +3,8 @@ name: create_formula_by_published_release.yml
 permissions:
   contents: write
 
+run-name: Publish ${{ inputs.name }} ${{ inputs.version }}
+
 on:
   workflow_dispatch:
     inputs:
@@ -42,6 +44,10 @@ on:
         type: string
         required: true
         description: jwt token
+      version:
+        type: string
+        required: true
+        description: version
 
 env:
   DECODED_JWT_FILENAME: "decoded_jwt.json"

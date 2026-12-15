@@ -10,6 +10,7 @@ class TapPackage(BaseModel):
     name: str
     description: str
     display_name: str | None = None
+    url: str
 
 
 class TapInfo(BaseModel):
@@ -27,8 +28,8 @@ class TapInfo(BaseModel):
         Path(FILENAME_TAP_INFO).write_text(data, encoding="utf-8")
 
     def update_formula(
-        self, *, name: str, description: str, display_name: str | None
+        self, *, name: str, description: str, display_name: str | None, url: str
     ) -> None:
         self.mapping_formulas[name] = TapPackage(
-            name=name, description=description, display_name=display_name
+            name=name, description=description, display_name=display_name, url=url
         )

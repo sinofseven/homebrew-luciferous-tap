@@ -10,7 +10,7 @@ brew tap charlie/all-tools
 
 ## Available Casks
 
-### gui-app
+### [gui-app](url:gui-app)
 
 GUI application
 
@@ -18,14 +18,22 @@ GUI application
 brew install --cask gui-app
 ```
 
+```bash
+brew install --cask charlie/all-tools/gui-app
+```
+
 ## Available Formulas
 
-### cli-tool
+### [cli-tool](url:cli-tool)
 
 CLI tool
 
 ```bash
 brew install cli-tool
+```
+
+```bash
+brew install charlie/all-tools/cli-tool
 ```
 
 ## Updating
