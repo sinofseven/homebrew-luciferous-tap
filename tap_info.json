@@ -22,7 +22,7 @@
     "rtid-cli": {
       "name": "rtid-cli",
       "description": "This is CLI Tool for generating Reversed Timestamp ID.",
-      "display_name": null,
+      "display_name": "rtid-cli",
       "url": "https://github.com/sinofseven/rtid-cli"
     }
   }
