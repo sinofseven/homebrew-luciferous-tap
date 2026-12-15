@@ -16,7 +16,7 @@ if TYPE_CHECKING:
 
 
 def custom_default(obj):
-    if isinstance(obj, tuple) or isinstance(obj, set):
+    if isinstance(obj, (tuple, set)):
         return {"type": str(type(obj)), "items": list(obj)}
     if isinstance(obj, datetime):
         return {"type": str(type(obj)), "value": obj.isoformat()}
@@ -33,11 +33,10 @@ def custom_default(obj):
     if is_dataclass(obj):
         if isinstance(obj, type):
             return {"type": str(obj)}
-        else:
-            return asdict(obj)
+        return asdict(obj)
     try:
         return {"type": str(type(obj)), "value": str(obj)}
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         return {
             "type": str(type(obj)),
             "failed to str": {"error": str(type(e)), "message": str(e)},
@@ -58,14 +57,14 @@ class Logger:
         self,
         msg: object,
         *args: object,
-        exc_info: logging._ExcInfoType = None,
+        exc_info: logging._ExcInfoType | None = None,
         stack_info: bool = False,
         stacklevel: int = 2,
         extra: Mapping[str, object] | None = None,
         **kwargs: object,
     ) -> None:
         self._powertools_logger.debug(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,
@@ -79,14 +78,14 @@ class Logger:
         self,
         msg: object,
         *args: object,
-        exc_info: logging._ExcInfoType = None,
+        exc_info: logging._ExcInfoType | None = None,
         stack_info: bool = False,
         stacklevel: int = 2,
         extra: Mapping[str, object] | None = None,
         **kwargs: object,
     ) -> None:
         self._powertools_logger.info(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,
@@ -100,14 +99,14 @@ class Logger:
         self,
         msg: object,
         *args: object,
-        exc_info: logging._ExcInfoType = None,
+        exc_info: logging._ExcInfoType | None = None,
         stack_info: bool = False,
         stacklevel: int = 2,
         extra: Mapping[str, object] | None = None,
         **kwargs: object,
     ) -> None:
         self._powertools_logger.warning(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,
@@ -121,14 +120,14 @@ class Logger:
         self,
         msg: object,
         *args: object,
-        exc_info: logging._ExcInfoType = None,
+        exc_info: logging._ExcInfoType | None = None,
         stack_info: bool = False,
         stacklevel: int = 2,
         extra: Mapping[str, object] | None = None,
         **kwargs: object,
     ) -> None:
         self._powertools_logger.error(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,
@@ -142,14 +141,14 @@ class Logger:
         self,
         msg: object,
         *args: object,
-        exc_info: logging._ExcInfoType = None,
+        exc_info: logging._ExcInfoType | None = None,
         stack_info: bool = False,
         stacklevel: int = 2,
         extra: Mapping[str, object] | None = None,
         **kwargs: object,
     ) -> None:
         self._powertools_logger.critical(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,
@@ -170,7 +169,7 @@ class Logger:
         **kwargs: object,
     ) -> None:
         self._powertools_logger.exception(
-            msg=msg,
+            msg,
             *args,
             exc_info=exc_info,
             stack_info=stack_info,

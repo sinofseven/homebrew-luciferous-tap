@@ -1,7 +1,7 @@
 import pytest
 
 from utils.jinja2.render_formula import render_formula
-from utils.models import AssetInfo, AssetPackage, FormulaInfo
+from utils.models import AssetInfo, AssetPackage, FormulaInfoV2
 
 
 class TestRenderFormula:
@@ -11,14 +11,15 @@ class TestRenderFormula:
             # full_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
-                        name="oidc-jwks-converter",
+                    "formula_info": FormulaInfoV2(
+                        name="oidc-jwks-converter-formula",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
                         description="Convert OIDC JWKS public keys to PEM format",
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_macos=AssetPackage(
@@ -42,7 +43,7 @@ class TestRenderFormula:
             # only_macos_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -50,6 +51,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_macos=AssetPackage(
@@ -65,7 +67,7 @@ class TestRenderFormula:
             # only_linux_arm64_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -73,6 +75,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_linux_arm64=AssetPackage(
@@ -88,7 +91,7 @@ class TestRenderFormula:
             # only_linux_amd64_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -96,6 +99,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_linux_amd64=AssetPackage(
@@ -111,7 +115,7 @@ class TestRenderFormula:
             # macos_and_linux_arm64_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -119,6 +123,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_macos=AssetPackage(
@@ -138,7 +143,7 @@ class TestRenderFormula:
             # 2_of_macos_and_linux_amd64_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -146,6 +151,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_macos=AssetPackage(
@@ -165,7 +171,7 @@ class TestRenderFormula:
             # 2_of_linux_arm64_and_linux_amd64_formula
             pytest.param(
                 {
-                    "formula_info": FormulaInfo(
+                    "formula_info": FormulaInfoV2(
                         name="oidc-jwks-converter",
                         class_name="OidcJwksConverter",
                         file_name="oidc_jwks_converter",
@@ -173,6 +179,7 @@ class TestRenderFormula:
                         homepage="https://github.com/sinofseven/oidc-jwks-converter",
                         version="0.1.0",
                         license="MIT",
+                        bin_name="oidc-jwks-converter",
                         command_test="--version",
                         assets=AssetInfo(
                             asset_linux_arm64=AssetPackage(

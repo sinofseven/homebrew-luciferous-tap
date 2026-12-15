@@ -9,9 +9,9 @@ logger = create_logger(__name__)
 
 @logging_function(logger)
 def parse_decoded_jwt_info(*, decoded_jwt_filename: str) -> DecodedJwtInfo:
-    with open(decoded_jwt_filename) as f:
-        data = json.load(f)
+    with open(decoded_jwt_filename, encoding="utf-8") as file:
+        payload = json.load(file)["payload"]
     return DecodedJwtInfo(
-        version=basename(data["payload"]["ref"]),
-        repository=data["payload"]["repository"],
+        version=basename(payload["ref"]),
+        repository=payload["repository"],
     )

@@ -1,6 +1,6 @@
 import os
+from collections.abc import Callable
 from functools import wraps
-from typing import Callable
 
 from .logger import Logger
 
@@ -50,10 +50,10 @@ def logging_handler(logger: Logger, *, with_return: bool = True) -> Callable:
                     logger.debug("handler return", data={"Return": result})
                 return result
             except Exception as e:
-                logger.error(
-                    f"error occurred in handler: {e}",
-                    exc_info=True,
-                    data={"Error": {"Type": str(type(e)), "Message": str(e)}},
+                error_message = str(e)
+                logger.exception(
+                    f"error occurred in handler: {error_message}",
+                    data={"Error": {"Type": str(type(e)), "Message": error_message}},
                 )
                 raise
 

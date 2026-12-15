@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 from pydantic import BaseModel, Field
 
@@ -17,16 +18,17 @@ class TapInfo(BaseModel):
 
     @staticmethod
     def load() -> TapInfo:
-        with open(FILENAME_TAP_INFO) as f:
-            raw = f.read()
-            return TapInfo.model_validate_json(raw)
+        return TapInfo.model_validate_json(
+            Path(FILENAME_TAP_INFO).read_text(encoding="utf-8")
+        )
 
-    def save(self):
-        data = self.model_dump()
-        with open(FILENAME_TAP_INFO, "w") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+    def save(self) -> None:
+        data = json.dumps(self.model_dump(), indent=2, ensure_ascii=False)
+        Path(FILENAME_TAP_INFO).write_text(data, encoding="utf-8")
 
-    def update_formula(self, *, name: str, description: str, display_name: str | None):
+    def update_formula(
+        self, *, name: str, description: str, display_name: str | None
+    ) -> None:
         self.mapping_formulas[name] = TapPackage(
             name=name, description=description, display_name=display_name
         )
