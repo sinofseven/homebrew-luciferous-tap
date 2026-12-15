@@ -58,7 +58,7 @@ jobs:
     environment: ${{ inputs.name }}
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Verify jwt
         uses: sinofseven/action-verify-jwt@6f037750c509b313bdcee6781790e7fdda8bc8f6 # v1.1.1
